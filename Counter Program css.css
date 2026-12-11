@@ -1,0 +1,35 @@
+
+body{
+    text-align: center;
+    color:rgb(33, 1, 121);
+    font-weight: bold;
+}
+    #container{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 1.5em;
+    background-color: rgb(153, 152, 152);
+    text-align: center;
+    width: 400px;
+    margin: auto;
+    padding: 1.5%;
+    padding-bottom:3%;
+    border-radius: 10px;
+}
+button{
+    border:none;
+    background-color: rgb(36, 36, 36);
+    color:white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+#counter-result-space{
+    font-weight: bold;
+    font-size: 5em;
+    padding:4%;
+}
+h1{
+    font-size: 3em;
+}
